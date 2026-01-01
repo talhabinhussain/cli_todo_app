@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "todo-cli-app"
+version = "0.1.0"
+description = "A command-line Todo application with in-memory storage"
+readme = "README.md"
+requires-python = ">=3.13"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+todo = "todo_cli.main:main"
+
+[project.urls]
+"Homepage" = "https://github.com/username/todo-cli-app"
+"Bug Reports" = "https://github.com/username/todo-cli-app/issues"
